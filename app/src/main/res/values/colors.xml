@@ -1,0 +1,4 @@
+<resources>
+    <color name="calc_bg">#FFFFFF</color>
+    <color name="calc_text">#000000</color>
+</resources>
